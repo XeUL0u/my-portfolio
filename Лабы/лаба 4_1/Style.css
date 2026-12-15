@@ -1,0 +1,92 @@
+@import url('https://googleapis.com');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* убрали все лишнее*/
+}
+body{
+    font-family: Segoe UI, Arial, sans-serif;
+    /* условия для всей страници*/
+}
+.gl{
+    font-weight: 400;
+}
+header h1{
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 45px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+h2{
+    font-weight: 400;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #8e2ad5;
+    padding-bottom: 10px;
+}
+.header_left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.header_right a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    background-color: #8e2ad5;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+.header_right a:hover{
+    background-color: white;
+    color: #8e2ad5;
+}
+.sl{
+    text-decoration: none;
+    color: #8e2ad5;
+    font-size: 20px;
+    background-color: white;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+.sl:hover{
+    background-color: #8e2ad5;
+    color: white;
+}
+.main{
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.blok{
+    max-width: 1920px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.photo{
+    flex: 1;
+    height: auto;
+    border-radius:20px;
+    object-fit: cover;
+}
+.text{
+    text-align: left;
+    font-size: 20px;
+    padding: 30px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    padding: 25px;
+}
